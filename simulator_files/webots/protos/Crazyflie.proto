@@ -8,8 +8,8 @@ PROTO Crazyflie [
   field SFVec3f    translation     0 0 0.015   # Is `Transform.translation`.
   field SFRotation rotation        0 0 1 0     # Is `Transform.rotation`.
   field SFString   name            "Crazyflie" # Is `Solid.name`.
-  field SFString   controller      "crazyflie_controller_c" # Is `Robot.controller`.
-#  field SFString   controller      "crazyflie" # Is `Robot.controller`.
+  field SFString   controller      "crazyflie_controller_py" # Is `Robot.controller`.
+#  field SFString   controller      "crazyflie_controller_c" # Is `Robot.controller`.
   field MFString   controllerArgs  []          # Is `Robot.controllerArgs`.
   field SFString   window          "<generic>" # Is `Robot.window`.
   field SFString   customData      ""          # Is `Robot.customData`.
